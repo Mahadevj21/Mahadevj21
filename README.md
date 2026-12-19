@@ -1,189 +1,74 @@
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,100:16213e&height=120&section=header" width="100%"/>
-
 # Mahadev Jangid
 
-### Full-Stack Developer | Java • Spring Boot • React • PostgreSQL • GenAI
+**Java Backend & Full-Stack Developer** · Spring Boot · React · PostgreSQL · GenAI
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=16&pause=1000&color=58A6FF&center=true&vCenter=true&width=550&lines=Building+production-grade+web+applications;Java+%7C+Spring+Boot+%7C+React+Developer;Exploring+Generative+AI+and+LLM+Integrations;Always+learning+and+shipping+projects" />
-</p>
+MCA student at NMIET, Pune (expected 2028). I build web apps end to end: REST APIs and security in Spring Boot, interfaces in React, data in PostgreSQL, and LLM features (Google Gemini) where they solve a real problem.
 
-<p align="center">
-  <a href="mailto:Mahadevjangid21@gmail.com">Email</a> •
-  <a href="https://github.com/Mahadevj21">GitHub</a>
-</p>
+📧 [Mahadevjangid21@gmail.com](mailto:Mahadevjangid21@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/mahadev-jangid)
 
-</div>
+**Open to:** full-time developer roles and paid internships (Pune or remote).
 
 ---
 
-## 👋 About Me
+## Projects
 
-I'm a Full-Stack Developer focused on building scalable web applications using Java, Spring Boot, React, and PostgreSQL.
+### PrepMate: AI Career Accelerator
+AI platform that generates personalised learning roadmaps and runs mock technical interviews with feedback and scoring.
 
-I enjoy designing robust backend systems, creating responsive user interfaces, and integrating Generative AI into practical products that solve real problems.
+- JWT authentication with role-based access
+- AI-generated roadmaps and interview feedback using the Google Gemini API
+- Automatic API failover so a failed model call does not break a session
+- Deployed on Vercel (frontend), Render (backend) and Supabase (database)
 
-Currently, I'm exploring:
-
-* 🤖 Generative AI & LLM integrations
-* ☁️ Cloud deployment and scalable architectures
-* 🏗️ System design and backend engineering
-* 🚀 Production-ready full-stack development
-
----
-
-# 🚀 Featured Projects
-
-## 🥇 PrepMate — AI Career Accelerator
-
-**AI-powered platform helping developers create learning roadmaps and practice technical interviews.**
-
-### Highlights
-
-* 🎯 Personalized AI-generated learning roadmaps
-* 🎙️ AI mock interviews with feedback and scoring
-* 🔐 Secure JWT authentication and role-based access
-* 🔄 Automated API failover and reliability mechanisms
-* 🌐 Deployed using Vercel, Render, and Supabase
-
-### Tech Stack
-
-`React 19` `Vite` `Spring Boot 3` `Java 17` `PostgreSQL`
-`Supabase` `Google Gemini API` `JWT`
-`Render` `Vercel`
+**Stack:** React 19, Vite, Java 17, Spring Boot 3, PostgreSQL, Supabase, Gemini API
+[Live demo](https://REPLACE-WITH-LIVE-URL) · [Code](https://github.com/Mahadevj21/Prepmate)
 
 ---
 
-## 🥈 JobTracker — Career Command Center
+### JobTracker: Job Search Command Center
+A SaaS-style app to organise a job search: applications, companies, salaries and interview stages in one place.
 
-**A SaaS-style application for organizing and optimizing job searches.**
+- Application tracking with multi-stage interview management
+- Automated follow-up email workflows (Spring Mail)
+- Analytics dashboard for job search insights
+- Secured with Spring Security
 
-### Highlights
-
-* 📋 Track applications, companies, salaries, and statuses
-* ⏳ Multi-stage interview management
-* 📧 Automated follow-up email workflows
-* 📊 Analytics dashboard for job search insights
-* 🌙 Modern responsive UI
-
-### Tech Stack
-
-`React 18`
-`Spring Boot`
-`Java 17`
-`PostgreSQL`
-`Spring Security`
-`Spring Mail`
-`Tailwind CSS`
+**Stack:** React 18, Java 17, Spring Boot, PostgreSQL, Spring Security, Tailwind CSS
+[Live demo](https://REPLACE-WITH-LIVE-URL) · [Code](https://github.com/Mahadevj21/REPLACE-WITH-REPO-NAME)
 
 ---
 
-## 🥉 PropManage — Real Estate Management Platform
+### PropManage: Real Estate Management Platform
+Role-based platform for buyers, sellers and administrators to list, manage and discover properties.
 
-**Role-based property management system for buyers, sellers, and administrators.**
+- Property listings with separate buyer and seller dashboards
+- Map-based property discovery (React Leaflet)
+- Analytics and reporting (Recharts)
+- Role-based authorization
 
-### Highlights
-
-* 🏠 Property listing and management
-* 🔑 Buyer and seller dashboards
-* 🗺️ Interactive property discovery using maps
-* 📈 Analytics and reporting
-* 🔒 Secure role-based authorization
-
-### Tech Stack
-
-`React`
-`Spring Boot`
-`Java`
-`PostgreSQL`
-`Hibernate`
-`React Leaflet`
-`Recharts`
+**Stack:** React, Java, Spring Boot, PostgreSQL, Hibernate/JPA
+[Live demo](https://REPLACE-WITH-LIVE-URL) · [Code](https://github.com/Mahadevj21/RealEstate)
 
 ---
 
-## 🏦 JPMorgan Chase Advanced Software Engineering (Forage)
+## Skills
 
-Virtual software engineering experience program focused on enterprise Java development and software engineering practices.
+| | |
+|---|---|
+| **Languages** | Java, JavaScript |
+| **Backend** | Spring Boot, Spring Security, Hibernate/JPA, REST APIs, JWT |
+| **Frontend** | React, Vite, Tailwind CSS |
+| **Data** | PostgreSQL, Supabase |
+| **AI** | Google Gemini API, LLM integration |
+| **Deploy & tools** | Vercel, Render, Git, GitHub, Postman |
 
-**Tech:** `Java`
+## Education & certifications
 
----
+- **MCA**, NMIET, Pune (expected 2028)
+- JPMorgan Chase Software Engineering virtual experience program, Forage (enterprise Java)
 
-# 🛠️ Tech Stack
+## Currently working on
 
-### Languages
-
-`Java` `JavaScript`
-
-### Backend
-
-`Spring Boot`
-`Spring Security`
-`Hibernate/JPA`
-`REST APIs`
-`JWT Authentication`
-
-### Frontend
-
-`React`
-`Vite`
-`Tailwind CSS`
-
-### AI & LLMs
-
-`Google Gemini API`
-`Prompt Engineering`
-`LLM Integration`
-
-### Databases
-
-`PostgreSQL`
-`Supabase`
-
-### Deployment
-
-`Vercel`
-`Render`
-
-### Tools
-
-`Git`
-`GitHub`
-`Postman`
-`VS Code`
-
----
-
-# 📊 GitHub Stats
-
-<div align="center">
-
-<br/>
-
-<img src="https://streak-stats.demolab.com?user=Mahadevj21&theme=tokyonight&hide_border=true"/>
-
-</div>
-
----
-
-## 🎯 Current Focus
-
-* Building AI-powered developer tools
-* Strengthening backend and system design skills
-* Exploring cloud-native deployment patterns
-* Contributing to impactful full-stack projects
-
----
-
-<div align="center">
-
-### Open to Internships • Collaborations • Full-Time Opportunities
-
-📧 [Mahadevjangid21@gmail.com](mailto:Mahadevjangid21@gmail.com)
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:16213e,100:1a1a2e&height=80&section=footer" width="100%"/>
-
-</div>
+- Data structures and algorithms practice
+- Backend system design and testing
+- Cloud deployment and reliability for my projects
